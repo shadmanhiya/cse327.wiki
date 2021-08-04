@@ -1,0 +1,1 @@
+![Use Case Diaram](https://files.slack.com/files-pri/T026D2XD95H-F02AACZDC12/image.png)
