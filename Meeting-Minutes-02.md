@@ -29,4 +29,9 @@ Start Time: 11.00pm End Time: 11:50pm
     <td>ZZ</td>
     <td>20/08/2021</td>
   </tr>
+  <tr>
+    <td>Meeting Agenda & Meeting Minutes 02</td>
+    <td>SH</td>
+    <td>20/08/2021</td>
+  </tr>
 </table>
