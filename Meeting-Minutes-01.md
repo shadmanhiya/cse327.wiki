@@ -1,6 +1,5 @@
 Date/Location: 14-July-2021, Google Meet 
 
-***
 ## Attendees:
 Zunaid Zaohar(ZZ), Rucksana Akter Upoma (RA), Md Mirajul Islam (MI), Md Abdullah Saleh (AS), Shadman
 Hiya(SH) 
